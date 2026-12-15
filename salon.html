@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KELMO — Rejoindre un duel</title>
+<meta name="robots" content="noindex">
+<style>
+  body { margin: 0; background: #102923; color: #E8F0EC; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 460px; margin: 0 auto; padding: 40px 22px 50px; text-align: center; }
+  .logo { display: flex; gap: 6px; justify-content: center; margin-bottom: 26px; }
+  .logo span { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 6px; font-weight: 700; font-size: 22px; background: #269C76; color: #fff; }
+  .logo span:nth-child(2), .logo span:nth-child(4) { background: #E4A743; }
+  h1 { font-size: 24px; margin: 0 0 8px; }
+  .gris { color: #A9BDB5; font-size: 15px; }
+  .code { display: flex; gap: 6px; justify-content: center; margin: 22px 0 26px; }
+  .code span { width: 42px; height: 50px; display: grid; place-items: center; border: 2px solid #E4A743; border-radius: 8px; color: #E4A743; font-size: 24px; font-weight: 700; background: #1A3A31; }
+  a.bouton { display: block; height: 56px; line-height: 56px; border-radius: 28px; background: #269C76; color: #fff; font-size: 18px; font-weight: 700; text-decoration: none; }
+  .aide { margin-top: 26px; text-align: left; background: #1A3A31; border-radius: 12px; padding: 14px 16px; font-size: 15px; color: #A9BDB5; }
+  footer { margin-top: 36px; font-size: 13px; color: #89958F; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo" aria-label="KELMO"><span>K</span><span>E</span><span>L</span><span>M</span><span>O</span></div>
+  <h1>Duel entre amis</h1>
+  <p class="gris" id="intro">Ton ami t’attend dans son salon.</p>
+  <div class="code" id="code" aria-label="Code du salon"></div>
+  <a class="bouton" id="ouvrir" href="#">Ouvrir dans KELMO</a>
+  <div class="aide">
+    Rien ne s’ouvre ? Ouvre KELMO, puis <strong>Duels › Duel entre amis › J’ai un code</strong>, et tape le code ci-dessus.<br><br>
+    Pas encore KELMO ? Demande le fichier d’installation à ton ami.
+  </div>
+  <footer>KELMO — À toi d’avoir le dernier mot.</footer>
+</main>
+<script>
+  // Code du salon : 6 caractères (sans 0, O, 1, I ni L), passé dans l'adresse : salon.html?salon=KPM4R7
+  var brut = (new URLSearchParams(location.search).get('salon') || '').toUpperCase().replace(/[\s-]/g, '');
+  var code = /^[ABCDEFGHJKMNPQRSTUVWXYZ2-9]{6}$/.test(brut) ? brut : '';
+  var cases = document.getElementById('code');
+  var bouton = document.getElementById('ouvrir');
+  if (code) {
+    code.split('').forEach(function (l) { var s = document.createElement('span'); s.textContent = l; cases.appendChild(s); });
+    // Android (Chrome, WhatsApp) : ouvre l'application KELMO sur le salon.
+    bouton.href = 'intent://salon?salon=' + code + '#Intent;scheme=io.kelmo.app;package=io.kelmo.app;end';
+  } else {
+    document.getElementById('intro').textContent = 'Ce lien ne contient pas de code de salon valable.';
+    bouton.style.display = 'none';
+  }
+</script>
+</body>
+</html>
