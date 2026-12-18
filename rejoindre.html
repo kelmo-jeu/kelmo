@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KELMO — Deviens testeur</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="KELMO — Deviens testeur">
+<meta property="og:description" content="Un jeu de mots en français. Inscris-toi en 2 minutes et viens battre tes amis au classement.">
+<style>
+  body { margin: 0; background: #102923; color: #E8F0EC; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 480px; margin: 0 auto; padding: 36px 20px 50px; }
+  .logo { display: flex; gap: 6px; justify-content: center; margin-bottom: 22px; }
+  .logo span { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 6px; font-weight: 700; font-size: 22px; background: #269C76; color: #fff; }
+  .logo span:nth-child(2), .logo span:nth-child(4) { background: #E4A743; }
+  h1 { font-size: 25px; margin: 0 0 6px; text-align: center; }
+  .intro { text-align: center; color: #A9BDB5; font-size: 16px; margin: 0 0 18px; }
+  .android { text-align: center; margin: 0 0 26px; font-size: 15px; color: #E4A743; font-weight: 600; }
+  .etape { background: #1A3A31; border-radius: 14px; padding: 16px 16px 18px; margin-bottom: 14px; }
+  .etape h2 { font-size: 18px; margin: 0 0 6px; display: flex; gap: 10px; align-items: center; }
+  .num { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #E4A743; color: #102923; display: grid; place-items: center; font-weight: 800; font-size: 16px; }
+  .etape p { margin: 6px 0 0; font-size: 15px; color: #C9D7D1; }
+  .attention { margin-top: 10px; padding: 10px 12px; border-left: 3px solid #E4A743; background: #14302A; font-size: 15px; color: #E8F0EC; border-radius: 0 8px 8px 0; }
+  a.bouton { display: block; margin-top: 14px; height: 52px; line-height: 52px; border-radius: 26px; background: #269C76; color: #fff; font-size: 17px; font-weight: 700; text-decoration: none; text-align: center; }
+  a.bouton.inactif { background: #405B54; color: #A9BDB5; pointer-events: none; }
+  h3 { font-size: 17px; margin: 30px 0 8px; }
+  details { background: #1A3A31; border-radius: 10px; padding: 10px 14px; margin-bottom: 8px; font-size: 15px; color: #C9D7D1; }
+  summary { cursor: pointer; color: #E8F0EC; font-weight: 600; }
+  footer { margin-top: 34px; font-size: 13px; color: #89958F; text-align: center; }
+  footer a { color: #A9BDB5; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo" aria-label="KELMO"><span>K</span><span>E</span><span>L</span><span>M</span><span>O</span></div>
+  <h1>Deviens testeur de KELMO</h1>
+  <p class="intro">Un jeu de mots en français : Mot du jour, Suite, Survie, Sprint et duels entre amis, avec un classement.</p>
+  <p class="android">📱 Android uniquement, pour l’instant</p>
+
+  <section class="etape">
+    <h2><span class="num">1</span>Donne ton adresse Gmail</h2>
+    <p>Une seule question, 30 secondes.</p>
+    <div class="attention"><strong>Celle de ton Play Store</strong>, sinon ça ne marchera pas. Pour la voir : ouvre le Play Store, touche ta photo en haut à droite.</div>
+    <a class="bouton" id="formulaire" href="#">Remplir le formulaire</a>
+  </section>
+
+  <section class="etape">
+    <h2><span class="num">2</span>Attends le feu vert</h2>
+    <p>Je t’ajoute à la liste des testeurs, en général dans la journée, et je te préviens sur WhatsApp.</p>
+  </section>
+
+  <section class="etape">
+    <h2><span class="num">3</span>Accepte l’invitation</h2>
+    <p>Connecte-toi avec la même adresse, puis touche « Devenir testeur ».</p>
+    <a class="bouton" href="https://play.google.com/apps/internaltest/4700948962925244604">Devenir testeur</a>
+  </section>
+
+  <section class="etape">
+    <h2><span class="num">4</span>Installe KELMO</h2>
+    <p>Depuis le Play Store, comme n’importe quelle application. Les mises à jour arriveront toutes seules.</p>
+    <div class="attention">Le Play Store affiche <strong>« io.kelmo.app (unreviewed) »</strong> au lieu de KELMO : c’est normal pendant la phase de test.</div>
+    <a class="bouton" href="https://play.google.com/store/apps/details?id=io.kelmo.app">Installer KELMO</a>
+  </section>
+
+  <h3>Un souci ?</h3>
+  <details>
+    <summary>Le Play Store dit « élément introuvable »</summary>
+    Soit je ne t’ai pas encore ajouté (étape 2), soit ton Play Store utilise une autre adresse que celle du formulaire. Vérifie l’adresse (Play Store › ta photo), et renvoie-moi la bonne au besoin.
+  </details>
+  <details>
+    <summary>J’ai un iPhone</summary>
+    Pas encore, désolé : KELMO n’existe que sur Android pour le moment.
+  </details>
+  <details>
+    <summary>Qu’est-ce que je dois faire comme testeur ?</summary>
+    Jouer, simplement. Si quelque chose cloche, utilise « Signaler un problème » en fin de partie. Et garde l’application installée : ça aide à sortir le jeu sur le Play Store.
+  </details>
+
+  <footer>
+    KELMO — À toi d’avoir le dernier mot.<br>
+    <a href="confidentialite.html">Confidentialité</a>
+  </footer>
+</main>
+<script>
+  // Lien du formulaire Google « Testeurs KELMO » (compte du propriétaire). Vide : le bouton reste grisé.
+  var FORMULAIRE = 'https://docs.google.com/forms/d/e/1FAIpQLSdJIDma2sAejhtzUG-rGOCyG2jVj5G2qgUqwPOzqWHv4uHmAA/viewform';
+  var b = document.getElementById('formulaire');
+  if (FORMULAIRE) { b.href = FORMULAIRE; } else { b.classList.add('inactif'); b.textContent = 'Formulaire bientôt disponible'; }
+</script>
+</body>
+</html>
