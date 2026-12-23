@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Remplacé par la valeur de --base-href (voir outils/construire_web.sh). -->
+  <base href="/kelmo/jouer/">
+  <meta charset="UTF-8">
+  <meta name="description" content="KELMO, le jeu de mots en français : mot du jour, duels en ligne, classements.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#102923">
+
+  <!-- iPhone : « Sur l'écran d'accueil » ouvre le jeu en plein écran, avec son icône. -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="KELMO">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>KELMO</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #102923; }
+    #attente { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; color: #A9BDB5; font: 15px system-ui, -apple-system, sans-serif; }
+    #attente .logo { display: flex; gap: 6px; }
+    #attente .logo span { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 6px; background: #269C76; color: #fff; font-weight: 700; font-size: 24px; }
+    #attente .logo span:nth-child(even) { background: #E4A743; color: #102923; }
+  </style>
+</head>
+<body>
+  <!-- Visible pendant le téléchargement, retiré à la première image du jeu. -->
+  <div id="attente"><div class="logo" aria-label="KELMO"><span>K</span><span>E</span><span>L</span><span>M</span><span>O</span></div>Chargement du jeu…</div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () { document.getElementById('attente').remove(); }, { once: true });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

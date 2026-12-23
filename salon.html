@@ -29,8 +29,9 @@
   <a class="bouton" id="ouvrir" href="#">Ouvrir dans KELMO</a>
   <div class="aide">
     Rien ne s’ouvre ? Ouvre KELMO, puis <strong>Duels › Duel entre amis › J’ai un code</strong>, et tape le code ci-dessus.<br><br>
-    Pas encore KELMO ? Demande le fichier d’installation à ton ami.
+    Pas encore KELMO ? Demande le lien d’installation à ton ami.
   </div>
+  <p><a id="navigateur" href="jouer/" style="color:#7FD8B5">iPhone ou ordinateur : jouer dans le navigateur</a></p>
   <footer>KELMO — À toi d’avoir le dernier mot.</footer>
 </main>
 <script>
@@ -42,7 +43,11 @@
   if (code) {
     code.split('').forEach(function (l) { var s = document.createElement('span'); s.textContent = l; cases.appendChild(s); });
     // Android (Chrome, WhatsApp) : ouvre l'application KELMO sur le salon.
-    bouton.href = 'intent://salon?salon=' + code + '#Intent;scheme=io.kelmo.app;package=io.kelmo.app;end';
+    var jeuWeb = 'jouer/?salon=' + code;
+    document.getElementById('navigateur').href = jeuWeb;
+    // iPhone, ordinateur : version web. Android : l'application.
+    if (!/Android/i.test(navigator.userAgent)) bouton.href = jeuWeb;
+    else bouton.href = 'intent://salon?salon=' + code + '#Intent;scheme=io.kelmo.app;package=io.kelmo.app;end';
   } else {
     document.getElementById('intro').textContent = 'Ce lien ne contient pas de code de salon valable.';
     bouton.style.display = 'none';
