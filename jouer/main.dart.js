@@ -28178,7 +28178,7 @@ return A.u($async$a61,r)},
 a5F(a){var s=0,r=A.v(t.H),q
 var $async$a5F=A.w(function(b,c){if(b===1)return A.r(c,r)
 for(;;)switch(s){case 0:s=3
-return A.m(A.a5Z(A.jz(null,null,"kelmo-jeu@protonmail.com",null,"subject=KELMO%200.8.27",null,"mailto",null),B.tY,null).hx(new A.aM9()),$async$a5F)
+return A.m(A.a5Z(A.jz(null,null,"kelmo-jeu@protonmail.com",null,"subject=KELMO%200.8.28",null,"mailto",null),B.tY,null).hx(new A.aM9()),$async$a5F)
 case 3:if(c||a.e==null){s=1
 break}s=4
 return A.m(A.vN(B.JF),$async$a5F)
@@ -32051,7 +32051,7 @@ q=a5
 s=1
 break}a5.d=!1
 p=$.aTG()
-p.b6(B.ek,"Initialize Supabase v2.18.5",null,null)
+p.b6(B.ek,"Initialize Supabase v2.18.6",null,null)
 o=new A.aqn(new A.b2(new A.ac($.ag,t.V),t.h))
 o.Bm()
 n=B.On.awi(o)
@@ -32085,7 +32085,7 @@ a2=A.cr($.b0Z(),o,o)
 a2.I(0,b)
 b=new A.adM(new A.aJG(),i,a2,d,A.p(o,t.QK),a0,a,n.b,c,a1)
 b.y=!0
-a1.b6(B.ek,"Initialize GoTrueClient v2.27.3 with url: "+i+", autoRefreshToken: true, flowType: "+c.b+", tickDuration: "+B.mD.k(0)+", tickThreshold: 3",null,null)
+a1.b6(B.ek,"Initialize GoTrueClient v2.27.4 with url: "+i+", autoRefreshToken: true, flowType: "+c.b+", tickDuration: "+B.mD.k(0)+", tickThreshold: 3",null,null)
 a1.b6(B.bL,"Initialize with headers: "+a2.k(0),null,null)
 c=new A.adH(i,a2,d)
 c.gVd()
@@ -32143,7 +32143,7 @@ k.I(0,A.jO(f,o,o))
 o=A.b9w(j,B.MD,null,null,k,b,null,m,B.mD,null)
 e.ch!==$&&A.aG()
 e.ch=o
-l.b6(B.ek,"Initialize SupabaseClient v2.16.6 with no custom access token",null,null)
+l.b6(B.ek,"Initialize SupabaseClient v2.16.7 with no custom access token",null,null)
 e.amr()
 a5.b=e
 a5.aqZ()
@@ -99848,7 +99848,7 @@ A.aBH.prototype={
 $0(){return this.a.l8("free")},
 $S:0}
 A.aBI.prototype={
-$0(){return this.a.iU(new A.qa("0.8.27",$.Ap().a,$.a6g().a,null))},
+$0(){return this.a.iU(new A.qa("0.8.28",$.Ap().a,$.a6g().a,null))},
 $S:0}
 A.aBJ.prototype={
 $0(){return A.N9(this.a)},
@@ -100426,7 +100426,7 @@ h=j.a.d
 if((h==="survival"||h==="sprint")&&j.cx)B.b.I(p,A.b([A.q("Partie termin\xe9e \u2022 "+j.k1+" mot(s) trouv\xe9(s) \u2022 Record : "+j.grf(),i,i,i,i,i,i),A.fU(B.aax,new A.aDk(j),i)],o))
 if(j.giE()&&j.cx){h=j.cy
 r=j.a.d==="suite"?6:1
-p.push(A.q("D\xe9fi termin\xe9 \u2022 "+h+"/"+r+" trouv\xe9(s) \u2022 "+(j.db+j.Q)+" s",i,i,i,i,i,i))}p.push(A.q("V0.8.27 \u2022 "+$.Ap().a+" mots \u2022 scores locaux",i,i,i,B.a4Y,i,i))
+p.push(A.q("D\xe9fi termin\xe9 \u2022 "+h+"/"+r+" trouv\xe9(s) \u2022 "+(j.db+j.Q)+" s",i,i,i,i,i,i))}p.push(A.q("V0.8.28 \u2022 "+$.Ap().a+" mots \u2022 scores locaux",i,i,i,B.a4Y,i,i))
 h=A.dK(s,B.r,A.cQ(!0,A.ik(!0,i,A.ai(A.b([A.b5(A.bB(A.pl(new A.bO(B.cb,A.ai(p,B.k,i,B.h,B.i),i),B.ec),i,i),1),new A.kX(i,j.x,new A.aDl(j),i)],o),B.k,i,B.h,B.i),i,i,i,j.f,!0,i,i,i,j.gqY(),i,i),B.K,!0),i,i)}return h},
 gE(a){return this.z}}
 A.aCL.prototype={
@@ -101461,7 +101461,7 @@ s=A.dJ(new A.aua(),!1,null,t.z)
 return A.bf(r,!1).dL(s)},
 $S:0}
 A.aua.prototype={
-$1(a){return new A.qa("0.8.27",$.Ap().a,$.a6g().a,null)},
+$1(a){return new A.qa("0.8.28",$.Ap().a,$.a6g().a,null)},
 $S:645}
 A.aui.prototype={
 $0(){var s=0,r=A.v(t.H),q=this,p,o
@@ -104331,7 +104331,7 @@ h=B.d.eD(n.d.a.a)
 g=n.a
 f=t.z
 s=7
-return A.m(j.cH("report_problem",A.U(["p_category",i,"p_message",h,"p_mode",g.c,"p_context",g.d,"p_version","0.8.27"],t.N,f),f),$async$AO)
+return A.m(j.cH("report_problem",A.U(["p_category",i,"p_message",h,"p_mode",g.c,"p_context",g.d,"p_version","0.8.28"],t.N,f),f),$async$AO)
 case 7:m=b
 d.a=A.bhv(m)
 p=2
@@ -104356,7 +104356,7 @@ if(n.c!=null)n.G(new A.aGN(d,n))
 case 1:return A.t(q,r)
 case 2:return A.r(o.at(-1),r)}})
 return A.u($async$AO,r)},
-B(a){var s,r,q,p,o,n,m,l=this,k=null,j=A.bb(a,B.he,t.w).w,i=l.x!=null?l.w:k,h=t.p,g=A.b([A.ar(A.b([B.O2,A.q("Version 0.8.27",k,k,k,B.kU,k,k)],h),B.cd,B.h,B.i,0,B.y),B.aX],h)
+B(a){var s,r,q,p,o,n,m,l=this,k=null,j=A.bb(a,B.he,t.w).w,i=l.x!=null?l.w:k,h=t.p,g=A.b([A.ar(A.b([B.O2,A.q("Version 0.8.28",k,k,k,B.kU,k,k)],h),B.cd,B.h,B.i,0,B.y),B.aX],h)
 if(!l.gafc())g.push(B.XA)
 else{s=l.x
 if(s!=null)B.b.I(g,A.b([B.al,A.q(s,k,k,k,B.a3S,k,k),B.eH,B.dr,A.b9(A.eC(B.FT,B.acV,new A.aGP(a),A.eo(B.B,k,k,B.af,k,B.c6)),48,k)],h))
@@ -117420,7 +117420,7 @@ return A.U(["X-Client-Info",A.A7("functions-dart","2.7.2",null)],q,q)})
 r($,"bkU","b2f",()=>new A.atf(A.b8g("plugins.flutter.io/google_mobile_ads/ump",A.baE(new A.atg()))))
 s($,"bmG","b3v",()=>A.cP("supabase.auth"))
 s($,"bir","b0Z",()=>{var q=t.N
-return A.U(["X-Client-Info",A.A7("gotrue-dart","2.27.3",null)],q,q)})
+return A.U(["X-Client-Info",A.A7("gotrue-dart","2.27.4",null)],q,q)})
 s($,"bid","aT5",()=>A.b4z("2024-01-01",A.oa("2024-01-01T00:00:00.0Z")))
 s($,"big","aT8",()=>A.bk("^[\\w!#%&'*+\\-.^`|~]+$",!0,!1))
 s($,"bm2","b34",()=>A.bk('["\\x00-\\x1F\\x7F\\\\]',!0,!1))
@@ -117549,9 +117549,9 @@ return q})
 s($,"bit","b10",()=>{var q=t.N
 return A.U(["X-Client-Info",A.A7("storage-dart","2.8.1",null)],q,q)})
 s($,"biu","b0Y",()=>{var q=t.z,p=t.N
-return A.jO(A.U(["X-Client-Info",A.A7("supabase-dart","2.16.6",A.aWW(null,null,null))],q,q),p,p)})
+return A.jO(A.U(["X-Client-Info",A.A7("supabase-dart","2.16.7",A.aWW(null,null,null))],q,q),p,p)})
 s($,"biv","b0X",()=>{var q=t.z,p=t.N
-return A.jO(A.U(["X-Client-Info",A.A7("supabase-flutter","2.18.5",A.aWW(null,null,null))],q,q),p,p)})
+return A.jO(A.U(["X-Client-Info",A.A7("supabase-flutter","2.18.6",A.aWW(null,null,null))],q,q),p,p)})
 s($,"bmF","a6d",()=>A.Q(A.Q(A.nR(),"window"),"localStorage"))
 s($,"bmH","aTG",()=>A.cP("supabase.supabase_flutter"))
 s($,"bkC","aP",()=>new A.Vm(B.qw,A.e_(null,t.H)))
